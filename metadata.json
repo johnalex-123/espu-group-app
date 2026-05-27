@@ -1,0 +1,6 @@
+{
+  "name": "CS PolyChat",
+  "description": "Secure online discussion app for the Department of Computer Science at Edo State Polytechnic with encrypted study channels, files, real-time polls, and integrated study schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
